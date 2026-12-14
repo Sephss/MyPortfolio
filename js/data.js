@@ -97,10 +97,53 @@ const PROJECTS = [
   },
 ];
 
-// Replace with your 8 certificates. Add url to show a verify link.
-const CERTS = Array.from({ length: 8 }, (_, i) => ({
-  name: `Certificate ${i + 1}`,
-  issuer: "Issuer and year",
-  url: "",
-  img: `images/cert${i + 1}.png`,
-}));
+const CERTS = [
+  {
+    name: "ITS Software Development ",
+    issuer: "Certiport | October 23, 2026",
+    url: "",
+    img: "images/cert1.png",
+  },
+  {
+    name: "Information Technology Specialist in Device Configuration and Management",
+    issuer: "Certiport | May 8, 2026",
+    url: "",
+    img: "images/cert2.png",
+  },
+  {
+    name: "ITS Network Security",
+    issuer: "Certiport | April 17, 2026",
+    url: "",
+    img: "images/cert3.png",
+  },
+  {
+    name: "Information Technology Specialist in Networking",
+    issuer: "Certiport | November 12, 2025",
+    url: "",
+    img: "images/cert4.png",
+  },
+  {
+    name: "Microsoft Excel Associate (Microsoft 365 Apps)",
+    issuer: "Certiport | September 29, 2026",
+    url: "",
+    img: "images/cert5.png",
+  },
+  {
+    name: "PMI Project Management Ready®",
+    issuer: "Certiport | October 25, 2025",
+    url: "",
+    img: "images/cert6.png",
+  },
+  {
+    name: "ITS JavaScript",
+    issuer: "Certiport | May 10, 2025",
+    url: "",
+    img: "images/cert7.png",
+  },
+  {
+    name: "IC3 GS6 Level 1",
+    issuer: "Certiport | November 25, 2024",
+    url: "",
+    img: "images/cert8.png",
+  },
+];
