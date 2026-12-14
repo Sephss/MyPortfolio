@@ -1,272 +1,166 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Code with Elie</title>
-    <link rel="icon" type="image/png" href="images/myprofile.png" />
-    <!-- Google Fonts -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Font Awesome for Icons -->
+    <link rel="icon" href="images/myprofile.png" />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&family=Geist+Mono:wght@400;600&display=swap"
     />
-
-    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("theme") || "dark";
+      } catch (e) {}
+    </script>
   </head>
   <body>
-    <!-- HERO SECTION -->
-    <header id="hero">
-      <div class="hero-container">
-        <div class="hero-text">
-          <p class="small-name">Joseph Eliezer</p>
-          <h1 class="big-name">Hi! I'm Elie</h1>
-          <h1 class="big-name-2">I'm a Multi-Platform Developer</h1>
-          <p class="hero-description">
-            I am a Multi-Platform Developer specializing in Android, Web, and
-            Desktop applications.
-          </p>
-          <div class="hero-buttons">
-            <a href="#projects" class="btn-primary">View Projects</a>
-            <div class="social-icons">
-              <a href="https://github.com/Sephss" target="_blank"
-                ><i class="fab fa-github"></i
-              ></a>
-              <a
-                href="https://www.linkedin.com/in/joseph-eliezer-viray-4a084638b"
-                target="_blank"
-                ><i class="fab fa-linkedin"></i
-              ></a>
-              <a
-                href="https://facebook.com/sephzzxx
-              "
-                target="_blank"
-                ><i class="fab fa-facebook"></i
-              ></a>
-            </div>
-          </div>
-        </div>
-        <div class="hero-image">
-          <img src="images/myprofile.png" alt="Profile Image" />
-        </div>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="rail">
+      <a class="brand" href="#top">Joseph Eliezer</a>
+      <button class="menu" aria-expanded="false" aria-controls="drawer">
+        Menu
+      </button>
+      <div id="drawer">
+        <nav aria-label="Main">
+          <a href="#about">About</a><a href="#skills">Skills</a
+          ><a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a
+          ><a href="#contact">Contact</a
+          ><a href="Projects.html">All projects</a>
+        </nav>
+        <button class="pill" data-palette>Quick jump <kbd>Ctrl K</kbd></button>
+        <button class="pill" data-theme-toggle>Light mode</button>
+        <a class="mail" href="mailto:josephviray41@gmail.com"
+          >josephviray41@gmail.com</a
+        >
       </div>
     </header>
-
-    <!-- ABOUT ME SECTION -->
-    <section id="about">
-      <h2 class="section-title">About Me</h2>
-      <p class="about-text">
-        I am a multi-platform developer and college student passionate about
-        programming and software development. I specialize in building Android,
-        Web, and Desktop applications while focusing on clean code, smooth user
-        experiences, and modern UI design. I enjoy creating systems that solve
-        real-world problems and continuously improving my skills through
-        learning and building projects.
-      </p>
-    </section>
-
-    <!-- SKILLS SECTION -->
-    <section id="skills">
-      <h2 class="section-title">My Skills</h2>
-      <div class="skills-container">
-        <div class="skill-category">
-          <h3>Mobile Development</h3>
-          <div class="skill-list">
-            <div class="skill-item">
-              <i class="fab fa-java"></i>
-              <p>Java</p>
+    <main id="main">
+      <div class="hero" id="top">
+        <canvas class="field" aria-hidden="true"></canvas>
+        <div class="stage">
+          <figure class="device" data-device="web">
+            <span class="chrome" aria-hidden="true"></span>
+            <div class="photo">
+              <img
+                src="images/myprofile.png"
+                alt="Portrait of Joseph Eliezer"
+              />
             </div>
-            <div class="skill-item">
-              <i class="fas fa-mobile-alt"></i>
-              <p>Kotlin</p>
-            </div>
-            <div class="skill-item">
-              <i class="fas fa-code"></i>
-              <p>XML</p>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-android"></i>
-              <p>Android Studio</p>
-            </div>
+          </figure>
+          <div class="switch" role="group" aria-label="Frame by platform">
+            <button data-target="web" aria-pressed="true">Web</button
+            ><button data-target="mobile" aria-pressed="false">Android</button
+            ><button data-target="desktop" aria-pressed="false">Desktop</button>
           </div>
         </div>
-        <div class="skill-category">
-          <h3>Web Development</h3>
-          <div class="skill-list">
-            <div class="skill-item">
-              <i class="fab fa-html5"></i>
-              <p>HTML</p>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-css3-alt"></i>
-              <p>CSS</p>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-js-square"></i>
-              <p>JavaScript</p>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-react"></i>
-              <p>React</p>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-node-js"></i>
-              <p>Node.js</p>
-            </div>
-            <div class="skill-item">
-              <i class="fab fa-php"></i>
-              <p>PHP</p>
-            </div>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>Desktop Development</h3>
-          <div class="skill-list">
-            <div class="skill-item">
-              <i class="fas fa-desktop"></i>
-              <p>C#</p>
-            </div>
-            <div class="skill-item">
-              <i class="fas fa-terminal"></i>
-              <p>Console Apps</p>
-            </div>
-            <div class="skill-item">
-              <i class="fas fa-window-maximize"></i>
-              <p>WinForms</p>
-            </div>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>Databases</h3>
-          <div class="skill-list">
-            <div class="skill-item">
-              <i class="fas fa-database"></i>
-              <p>SQLite</p>
-            </div>
-            <div class="skill-item">
-              <i class="fas fa-database"></i>
-              <p>MySQL</p>
-            </div>
-            <div class="skill-item">
-              <i class="fas fa-fire"></i>
-              <p>Firebase</p>
-            </div>
-          </div>
+        <div>
+          <h1>Hi, I’m Elie</h1>
+          <p class="typing">I build <span data-type>Android apps</span></p>
+          <p class="lead">
+            A multi-platform developer and college student turning real problems
+            into working software.
+          </p>
+          <p class="links">
+            <a href="https://github.com/Sephss" target="_blank" rel="noopener"
+              >github ↗</a
+            ><a
+              href="https://www.linkedin.com/in/joseph-eliezer-viray-4a084638b"
+              target="_blank"
+              rel="noopener"
+              >linkedin ↗</a
+            ><a
+              href="https://facebook.com/sephzzxx"
+              target="_blank"
+              rel="noopener"
+              >facebook ↗</a
+            >
+          </p>
+          <a class="btn" href="#projects">View projects</a>
         </div>
       </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects">
-      <h2 class="section-title">Recent Projects</h2>
-      <div class="projects-container">
-        <!-- Project Card -->
-        <div class="project-card">
-          <img src="images/Project1.png" alt="Project Image" />
-          <div class="project-info">
-            <h3>MKVS Information System</h3>
-            <p>
-              A real-world government desktop system I developed to manage
-              records, payroll, and administrative tasks efficiently. Built with
-              C# and WinForms, it demonstrates practical, user-friendly
-              solutions for real-world use.
-            </p>
-            <span class="tech-stack">C#, Winforms, Visual Studio</span>
-          </div>
-        </div>
-        <div class="project-card">
-          <img src="images/Project8.png" alt="Project Image" />
-          <div class="project-info">
-            <h3>LP3 HOA v1.0 — Homeowners Association Management System</h3>
-            <p>
-              A full-stack web and Android application designed to streamline
-              homeowners association operations, resident management, and
-              community services. It features centralized resident records,
-              announcements, document requests, facility reservations, grievance
-              reporting, maintenance tracking, and administrative analytics,
-              built to support approximately 1,000–2,000 users.
-            </p>
-            <span class="tech-stack"
-              >HTML, CSS, Javascript, Firebase, Java, Android Studio, Visual
-              Studio</span
-            >
-          </div>
-        </div>
-        <div class="project-card">
-          <img src="images/Project9.png" alt="Project Image" />
-          <div class="project-info">
-            <h3>
-              CA-LALAY: Online Vehicle Service Management System with Android
-              Technology and 2D Mapping
-            </h3>
-            <p>
-              A capstone project I developed as a sole developer, featuring an
-              Android application for customers and vehicle service providers,
-              alongside a web-based admin dashboard. The system integrates 2D
-              mapping, service discovery, booking and billing, real-time
-              messaging, transaction tracking, ratings, and administrative tools
-              to simplify vehicle service management and improve connectivity
-              between customers and service providers.
-            </p>
-            <span class="tech-stack"
-              >Java, Firebase, Android Studio, HTML, CSS, JavaScript, Visual
-              Studio</span
-            >
-          </div>
-        </div>
-        <div class="view-all-projects-container">
-          <a href="Projects.html" target="_blank">View all projects</a>
-        </div>
+      <div class="stats">
+        <p><b data-count="projects">9</b>projects built</p>
+        <p><b data-count="platforms">3</b>platforms</p>
+        <p><b data-count="certs">8</b>certificates</p>
       </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact">
-      <h2 class="section-title">Contact Me</h2>
-      <div class="contact-container">
-        <form
-          id="contact-form"
-          action="https://formspree.io/f/xlgwjwrn"
-          method="POST"
-        >
-          <input type="text" placeholder="Your Name" name="name" required />
-          <input type="email" placeholder="Your Email" required name="email" />
-          <textarea
-            placeholder="Your Message"
-            rows="5"
-            name="message"
-            required
-          ></textarea>
-          <button type="submit" class="btn-primary">Send Message</button>
+      <div class="marquee" aria-hidden="true"><div data-marquee></div></div>
+      <section id="about">
+        <h2>about</h2>
+        <p class="big">
+          I write clean code and design smooth, modern interfaces for systems
+          people actually use, from government records to community apps.
+        </p>
+      </section>
+      <section id="skills">
+        <h2>skills</h2>
+        <dl class="stack">
+          <div>
+            <dt>Mobile</dt>
+            <dd>
+              <span>Java</span><span>Kotlin</span><span>XML</span
+              ><span>Android Studio</span>
+            </dd>
+          </div>
+          <div>
+            <dt>Web</dt>
+            <dd>
+              <span>HTML</span><span>CSS</span><span>JavaScript</span
+              ><span>React</span><span>Node.js</span><span>PHP</span>
+            </dd>
+          </div>
+          <div>
+            <dt>Desktop</dt>
+            <dd>
+              <span>C#</span><span>Console apps</span><span>WinForms</span>
+            </dd>
+          </div>
+          <div>
+            <dt>Databases</dt>
+            <dd><span>SQLite</span><span>MySQL</span><span>Firebase</span></dd>
+          </div>
+        </dl>
+      </section>
+      <section id="projects">
+        <h2>featured projects</h2>
+        <div class="projects featured" data-projects="featured"></div>
+        <a class="btn" href="Projects.html">View all projects</a>
+      </section>
+      <section id="certifications">
+        <h2>certifications</h2>
+        <ul class="certs" data-certs></ul>
+      </section>
+      <section id="contact">
+        <h2>let’s build something</h2>
+        <form action="https://formspree.io/f/xlgwjwrn" method="POST">
+          <label>Name<input name="name" autocomplete="name" required /></label
+          ><label
+            >Email<input
+              type="email"
+              name="email"
+              autocomplete="email"
+              required
+          /></label>
+          <label class="wide"
+            >Message<textarea
+              name="message"
+              rows="5"
+              required
+            ></textarea></label
+          ><button class="btn">Send message</button>
         </form>
-        <div class="additional-dets">
-          <div class="contact-info">
-            <p>Email: <b>josephviray41@gmail.com</b></p>
-            <div class="social-icons">
-              <a href="https://github.com/Sephss" target="_blank"
-                ><i class="fab fa-github"></i
-              ></a>
-              <a
-                href="https://www.linkedin.com/in/joseph-eliezer-viray-4a084638b"
-                target="_blank"
-                ><i class="fab fa-linkedin"></i
-              ></a>
-              <a href="https://facebook.com/sephzzxx" target="_blank"
-                ><i class="fab fa-facebook"></i
-              ></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- JS -->
+      </section>
+      <footer>© 2026 Joseph Eliezer Viray</footer>
+    </main>
+    <dialog aria-label="Quick jump">
+      <input type="search" placeholder="Where to?" aria-label="Search pages" />
+      <ul></ul>
+    </dialog>
+    <script src="js/data.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>
