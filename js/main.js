@@ -6,7 +6,7 @@ const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const card = (
   p,
 ) => `<article class="card"><img src="images/${p.img}" alt="Screenshot of ${p.title}" loading="lazy"><div>
-<h3>${p.title}</h3><p>${p.summary}</p><button class="link" data-project="${PROJECTS.indexOf(p)}">More details</button>
+<h3>${p.title}</h3><p>${p.summary}</p><p class="card-links"><button class="link" data-project="${PROJECTS.indexOf(p)}">More details</button>${p.github ? `<a class="link" href="${p.github}" target="_blank" rel="noopener" aria-label="GitHub repository for ${p.title}">GitHub ↗</a>` : ""}</p>
 <ul class="tags">${p.tech
   .split(", ")
   .map((t) => `<li>${t}</li>`)

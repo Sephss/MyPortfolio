@@ -684,3 +684,13 @@ html {
 .modal img {
   height: min(55svh, 30rem);
 }
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+.card .card-links .link {
+  margin: 0;
+  color: var(--text);
+}
